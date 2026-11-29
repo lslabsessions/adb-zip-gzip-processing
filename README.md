@@ -4,7 +4,7 @@ This lab explores two reasons to use compression when transferring files: reduci
 
 ## Environment and sample data
 
-I used Oracle Autonomous AI Database 26ai with Oracle APEX 26.1 for this lab. The GZIP scripts use `UTL_COMPRESS`, a built-in Oracle Database package that is also available on-premises and works independently of Oracle APEX. The ZIP scripts use APEX_ZIP, which is supplied with Oracle APEX.
+I used Oracle Autonomous AI Database 26ai with Oracle APEX 26.1 for this lab. The GZIP scripts use `UTL_COMPRESS`, a built-in Oracle Database package that is also available on-premises and works independently of Oracle APEX. The ZIP scripts use `APEX_ZIP`, which is supplied with Oracle APEX.
 
 Oracle APEX is included with Oracle Autonomous AI Database Serverless, so I could use APEX_ZIP directly in this lab. Whenever possible, I prefer to use components that are already available in the database. On an on-premises Oracle Database without APEX, Anton Scheffer’s [as_zip](https://github.com/antonscheffer/as_zip) package is a practical alternative when the only requirement is to create and extract ZIP files in PL/SQL.
 
